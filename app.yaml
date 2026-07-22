@@ -1,0 +1,13 @@
+files:
+  - main.py
+  - maixcam_undistort.py
+  - README.md
+  - vision_config.py
+  - vision_detect.py
+  - vision_render.py
+id: svk2493
+name: 25_TI_cup_C
+version: 1.0.0
+author: svika
+icon: app.png
+desc: 25电赛c题，单目测距与重叠正方形识别
